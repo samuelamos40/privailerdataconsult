@@ -1,0 +1,11 @@
+[build]
+  # This matches your package.json build script
+  command = "pnpm build"
+  # This matches your vite.config.ts output folder
+  publish = "dist/public"
+
+# This part fixes the "Page Not Found" error when you refresh pages
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
